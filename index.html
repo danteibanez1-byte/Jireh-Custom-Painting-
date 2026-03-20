@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dante's Painting Co LLC | House Painters in Jonesboro, Riverdale, Fayetteville, Stockbridge & Atlanta GA</title>
+
+<meta name="description" content="Dante's Painting Co LLC provides professional interior and exterior house painting in Jonesboro, Riverdale, Fayetteville, Morrow, Stockbridge, Atlanta and McDonough GA. Free estimates. Bilingual English & Spanish.">
+
+<!-- LocalBusiness Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Dante's Painting Co LLC",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Jonesboro",
+    "addressRegion": "GA",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    "Jonesboro GA",
+    "Riverdale GA",
+    "Fayetteville GA",
+    "Morrow GA",
+    "Stockbridge GA",
+    "Atlanta GA",
+    "McDonough GA"
+  ],
+  "url": "https://yourwebsite.com",
+  "telephone": "+1-973-282-6022",
+  "description": "Professional interior and exterior painting services in the Atlanta Metro South region."
+}
+</script>
+
+<style>
+
+/* ===== GLOBAL LUXURY BRANDING ===== */
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#f4f6f8;
+  color:#333;
+  position:relative;
+}
+
+header{
+  background:#0f172a;
+  color:white;
+  padding:20px;
+  text-align:center;
+  border-bottom:4px solid #d4af37;
+  position:relative;
+}
+
+/* LANGUAGE TOGGLE */
+.lang-toggle {
+  position:absolute;
+  top:20px;
+  right:20px;
+  display:flex;
+  gap:8px;
+}
+
+.lang-toggle button {
+  background:#d4af37;
+  border:none;
+  padding:6px 12px;
+  border-radius:6px;
+  font-weight:bold;
+  cursor:pointer;
+  color:#0f172a;
+  transition:0.3s;
+}
+
+.lang-toggle button:hover {
+  background:#b8922c;
+  color:white;
+}
+
+/* HERO */
+.hero{
+  background:url("https://www.thespruce.com/thmb/y_Ew8XgTPntgwxIBNOwmgErL298=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/RanchoEncinitasTreehouse-LivingRoom19-c309b60db6ab4da792f885b37ee16899.jpg");
+  background-size:cover;
+  background-position:center;
+  padding:120px 20px;
+  color:white;
+  text-align:center;
+  position:relative;
+}
+
+.hero::before{
+  content:"";
+  position:absolute;
+  top:0; left:0;
+  width:100%; height:100%;
+  background:rgba(0,0,0,0.55);
+}
+
+.hero h1, .hero p, .hero .cta{
+  position:relative;
+  z-index:2;
+}
+
+.hero h1{
+  font-size:42px;
+  font-weight:800;
+}
+
+.cta{
+  background:#2563eb;
+  padding:15px 28px;
+  border-radius:40px;
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  display:inline-block;
+  margin-top:20px;
+}
+
+/* SECTIONS */
+.section{
+  max-width:1100px;
+  margin:auto;
+  padding:70px 20px;
+}
+
+.section h2{
+  text-align:center;
+  font-size:30px;
+  margin-bottom:30px;
+  color:#0f172a;
+}
+
+.services{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.1);
+  text-align:center;
+  border-top:4px solid #d4af37;
+}
+
+/* GALLERY */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.gallery img{
+  width:100%;
+  border-radius:10px;
+}
+
+/* BEFORE AFTER */
+.ba-container{
+  max-width:900px;
+  margin:auto;
+}
+
+.ba-image{
+  position:relative;
+  width:100%;
+  overflow:hidden;
+  border-radius:10px;
+}
+
+.ba-image img{
+  width:100%;
+  display:block;
+}
+
+.after{
+  position:absolute;
+  top:0;
+  left:0;
+  width:50%;
+  overflow:hidden;
+}
+
+#slider{
+  width:100%;
+  margin-top:15px;
+}
+
+/* REVIEWS */
+.reviews{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.review{
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  border-left:4px solid #2563eb;
+}
+
+/* ESTIMATE */
+.estimator{
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.1);
+  max-width:500px;
+  margin:auto;
+}
+
+.estimator input{
+  width:100%;
+  padding:12px;
+  margin-top:10px;
+  border-radius:6px;
+  border:1px solid #ddd;
+}
+
+.estimator button{
+  background:#2563eb;
+  color:white;
+  border:none;
+  padding:12px;
+  margin-top:15px;
+  border-radius:8px;
+  cursor:pointer;
+  width:100%;
+}
+
+/* CONTACT */
+.contact{
+  background:white;
+  padding:40px;
+  border-radius:10px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.1);
+  max-width:600px;
+  margin:auto;
+}
+
+input, textarea{
+  width:100%;
+  padding:12px;
+  margin-top:10px;
+  border-radius:6px;
+  border:1px solid #ddd;
+}
+
+button{
+  background:#2563eb;
+  color:white;
+  border:none;
+  padding:14px;
+  font-size:18px;
+  border-radius:8px;
+  margin-top:15px;
+  cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+  background:#0f172a;
+  color:white;
+  text-align:center;
+  padding:30px;
+  margin-top:60px;
+  border-top:4px solid #d4af37;
+}
+
+/* CALL BUTTON */
+.sticky-call{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#16a34a;
+  color:white;
+  padding:16px 22px;
+  border-radius:50px;
+  font-weight:bold;
+  text-decoration:none;
+  box-shadow:0 10px 20px rgba(0,0,0,0.25);
+}
+
+/* MOBILE */
+@media (max-width:600px){
+  .hero h1{font-size:28px;}
+  .section{padding:40px 15px;}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h2 data-en="Dante's Painting Co LLC" data-es="Dante's Painting Co LLC">Dante's Painting Co LLC</h2>
+  <p data-en="Professional Painters — Atlanta Metro GA" data-es="Pintores Profesionales — Área Metropolitana de Atlanta">Professional Painters — Atlanta Metro GA</p>
+
+  <div class="lang-toggle">
+    <button onclick="setLanguage('en')">EN</button>
+    <button onclick="setLanguage('es')">ES</button>
+  </div>
+</header>
+
+<section class="hero">
+
+  <h1 data-en="Transform Your Home With Professional Painting"
+      data-es="Transforma tu hogar con pintura profesional">
+    Transform Your Home With Professional Painting
+  </h1>
+
+  <p data-en="Interior • Exterior • Cabinets • Pressure Washing"
+     data-es="Interiores • Exteriores • Gabinetes • Lavado a presión">
+    Interior • Exterior • Cabinets • Pressure Washing
+  </p>
+
+  <a class="cta"
+     data-en="Get Free Estimate"
+     data-es="Solicitar Presupuesto Gratis">
+    Get Free Estimate
+  </a>
+
+</section>
+
+<section class="section">
+
+  <h2 data-en="Our Services" data-es="Nuestros Servicios">Our Services</h2>
+
+  <div class="services">
+
+    <div class="card">
+      <h3 data-en="Interior Painting" data-es="Pintura Interior">Interior Painting</h3>
+      <p data-en="Walls, trim, ceilings and full interior repainting."
+         data-es="Paredes, molduras, techos y repintado completo del interior.">
+        Walls, trim, ceilings and full interior repainting.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3 data-en="Exterior Painting" data-es="Pintura Exterior">Exterior Painting</h3>
+      <p data-en="Professional exterior home painting."
+         data-es="Pintura exterior profesional para su hogar.">
+        Professional exterior home painting.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3 data-en="Cabinet Painting" data-es="Pintura de Gabinetes">Cabinet Painting</h3>
+      <p data-en="Kitchen and bathroom cabinet refinishing."
+         data-es="Renovación de gabinetes de cocina y baño.">
+        Kitchen and bathroom cabinet refinishing.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3 data-en="Pressure Washing" data-es="Lavado a Presión">Pressure Washing</h3>
+      <p data-en="Exterior cleaning and preparation."
+         data-es="Limpieza y preparación exterior.">
+        Exterior cleaning and preparation.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="section">
+
+  <h2 data-en="Recent Projects" data-es="Proyectos Recientes">Recent Projects</h2>
+
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+    <img src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154">
+    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2">
+    <img src="https://images.unsplash.com/photo-1600573472591-ee6b68d14c68">
+  </div>
+
+</section>
+
+<section class="section">
+
+  <h2 data-en="Before & After" data-es="Antes y Después">Before & After</h2>
+
+  <div class="ba-container">
+    <div class="ba-image">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+      <img src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154" class="after" id="afterImage">
+      <input type="range" min="0" max="100" value="50" id="slider">
+    </div>
+  </div>
+
+</section>
+
+<section class="section">
+
+  <h2 data-en="Customer Reviews" data-es="Reseñas de Clientes">Customer Reviews</h2>
+
+  <div class="reviews">
+
+    <div class="review">
+      ⭐⭐⭐⭐⭐  
+      <p data-en="Great work repainting our living room and kitchen. Very professional."
+         data-es="Excelente trabajo pintando nuestra sala y cocina. Muy profesionales.">
+        Great work repainting our living room and kitchen. Very professional.
+      </p>
+      <b>- Maria R.</b>
+    </div>
+
+    <div class="review">
+      ⭐⭐⭐⭐⭐  
+      <p data-en="Exterior painting job came out perfect. Highly recommend."
+         data-es="El trabajo de pintura exterior quedó perfecto. Muy recomendados.">
+        Exterior painting job came out perfect. Highly recommend.
+      </p>
+      <b>- David L.</b>
+    </div>
+
+    <div class="review">
+      ⭐⭐⭐⭐⭐  
+      <p data-en="Cabinet repaint made our kitchen look brand new."
+         data-es="La pintura de gabinetes hizo que nuestra cocina se viera como nueva.">
+        Cabinet repaint made our kitchen look brand new.
+      </p>
+      <b>- Jessica T.</b>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="section">
+
+  <h2 data-en="Quick Estimate" data-es="Cotización Rápida">Quick Estimate</h2>
+
+  <div class="estimator">
+
+    <label data-en="Room Size (sq ft)" data-es="Tamaño del cuarto (pies²)">Room Size (sq ft)</label>
+    <input type="number" id="size">
+
+    <button onclick="estimate()"
+            data-en="Calculate Estimate"
+            data-es="Calcular Cotización">
+      Calculate Estimate
+    </button>
+
+    <h3 id="price" data-en="Estimated price:" data-es="Precio estimado:">Estimated price:</h3>
+
+  </div>
+
+</section>
+
+<section class="section">
+
+  <h2 data-en="Service Area" data-es="Área de Servicio">Service Area</h2>
+
+  <h3 data-en="Proudly Serving Atlanta Metro & South Atlanta Communities"
+      data-es="Sirviendo con orgullo al área metropolitana de Atlanta y comunidades del sur de Atlanta">
+    Proudly Serving Atlanta Metro & South Atlanta Communities
+  </h3>
+
+  <!-- SVG Service Map -->
+  <div style="margin:30px 0;">
+    <svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto;">
+      <rect x="0" y="0" width="600" height="400" fill="#0f172a" rx="20" />
+      <text x="300" y="40" text-anchor="middle" fill="#ffffff" font-size="20" font-family="Arial" font-weight="bold">
+        Service Area / Área de Servicio
+      </text>
+
+      <circle cx="300" cy="200" r="10" fill="#d4af37" />
+      <text x="300" y="225" text-anchor="middle" fill="#ffffff" font-size="14" font-family="Arial">
+        Atlanta
+      </text>
+
+      <line x1="300" y1="200" x2="260" y2="270" stroke="#ffffff" stroke-width="2" />
+      <circle cx="260" cy="270" r="7" fill="#2563eb" />
+      <text x="260" y="295" text-anchor="middle" fill="#ffffff" font-size="12" font-family="Arial">
+        Jonesboro
+      </text>
+
+      <line x1="300" y1="200" x2="240" y2="220" stroke="#ffffff" stroke-width="2" />
+      <circle cx="240" cy="220" r="7" fill="#2563eb" />
+      <text x="240" y="245" text-anchor="middle" fill="#ffffff" font-size="12" font-family="Arial">
+        Riverdale
+      </text>
+
+      <line x1="300" y1="200" x2="260" y2="320" stroke="#ffffff" stroke-width="2" />
+      <circle cx="260" cy="320" r="7" fill="#2563eb" />
+      <text x="260" y="345" text-anchor="middle" fill="#ffffff" font-size="12" font-family="Arial">
+        Fayetteville
+      </text>
+
+      <line x1="300" y1="200" x2="330" y2="260" stroke="#ffffff" stroke-width="2" />
+      <circle cx="330" cy="260" r="7" fill="#2563eb" />
+      <text x="330" y="285" text-anchor="middle" fill="#ffffff" font-size="12" font-family="Arial">
+        Morrow
+      </text>
+
+      <line x1="300" y1="200" x2="360" y2="280" stroke="#ffffff" stroke-width="2" />
+      <circle cx="360" cy="280" r="7" fill="#2563eb" />
+      <text x="360" y="305" text-anchor="middle" fill="#ffffff" font-size="12" font-family="Arial">
+        Stockbridge
+      </text>
+
+      <line x1="300" y1="200" x2="390" y2="320" stroke="#ffffff" stroke-width="2" />
+      <circle cx="390" cy="320" r="7" fill="#2563eb" />
+      <text x="390" y="345" text-anchor="middle" fill="#ffffff" font-size="12" font-family="Arial">
+        McDonough
+      </text>
+
+      <rect x="30" y="60" width="210" height="70" fill="none" stroke="#d4af37" stroke-width="1.5" rx="8" />
+      <circle cx="50" cy="80" r="6" fill="#d4af37" />
+      <text x="70" y="84" fill="#ffffff" font-size="12" font-family="Arial">Atlanta (Center)</text>
+
+      <circle cx="50" cy="105" r="6" fill="#2563eb" />
+      <text x="70" y="109" fill="#ffffff" font-size="12" font-family="Arial">Service Cities</text>
+    </svg>
+  </div>
+
+  <h3 data-en="Dante’s Painting Co LLC provides professional interior and exterior painting services throughout the South Atlanta region, including Jonesboro, Riverdale, Fayetteville, Morrow, Stockbridge, Atlanta, and McDonough. Homeowners choose us for reliable service, clean workmanship, and high-quality finishes."
+     data-es="Dante’s Painting Co LLC ofrece servicios profesionales de pintura interior y exterior en el área del sur de Atlanta, incluyendo Jonesboro, Riverdale, Fayetteville, Morrow, Stockbridge, Atlanta y McDonough. Los propietarios nos eligen por nuestro servicio confiable, trabajo limpio y acabados de alta calidad.">
+    Dante’s Painting Co LLC provides professional interior and exterior painting services throughout the South Atlanta region, including Jonesboro, Riverdale, Fayetteville, Morrow, Stockbridge, Atlanta, and McDonough. Homeowners choose us for reliable service, clean workmanship, and high-quality finishes.
+</h3>
+
+  <p data-en="Our service map highlights the main communities we work in across the Atlanta Metro South region."
+     data-es="Nuestro mapa de servicio muestra las principales comunidades donde trabajamos en la región sur del área metropolitana de Atlanta.">
+    Our service map highlights the main communities we work in across the Atlanta Metro South region.
+  </p>
+
+  <ul style="list-style:none; padding:0; text-align:center; margin-top:20px;">
+    <li><a href="#contact" style="color:#2563eb;">Painters in Jonesboro GA</a></li>
+    <li><a href="#contact" style="color:#2563eb;">Painters in Riverdale GA</a></li>
+    <li><a href="#contact" style="color:#2563eb;">Painters in Fayetteville GA</a></li>
+    <li><a href="#contact" style="color:#2563eb;">Painters in Morrow GA</a></li>
+    <li><a href="#contact" style="color:#2563eb;">Painters in Stockbridge GA</a></li>
+    <li><a href="#contact" style="color:#2563eb;">Painters in McDonough GA</a></li>
+  </ul>
+
+</section>
+
+<section class="section" id="contact">
+
+  <div class="contact">
+
+    <h2 data-en="Request Free Estimate" data-es="Solicitar Presupuesto Gratis">Request Free Estimate</h2>
+
+    <form action="https://formspree.io/f/xlgpaver" method="POST">
+
+      <label data-en="Your email:" data-es="Su correo electrónico:">Your email:</label>
+      <input type="email" name="email">
+
+      <label data-en="Your message:" data-es="Su mensaje:">Your message:</label>
+      <textarea name="message"></textarea>
+
+      <button type="submit" data-en="Send" data-es="Enviar">Send</button>
+
+    </form>
+
+  </div>
+
+</section>
+
+<footer>
+
+  <p>© 2026 Dante's Painting Co LLC</p>
+
+  <p data-en="Serving: Jonesboro • Riverdale • Fayetteville • Morrow • Stockbridge • Atlanta • McDonough"
+     data-es="Sirviendo: Jonesboro • Riverdale • Fayetteville • Morrow • Stockbridge • Atlanta • McDonough">
+    Serving: Jonesboro • Riverdale • Fayetteville • Morrow • Stockbridge • Atlanta • McDonough
+  </p>
+
+  <p data-en="Licensed & Insured" data-es="Licenciados y Asegurados">Licensed & Insured</p>
+
+</footer>
+
+<a class="sticky-call" href="tel:+19732826022"
+   data-en="Call Now"
+   data-es="Llamar Ahora">
+  Call Now
+</a>
+
+<script>
+
+/* BEFORE/AFTER SLIDER */
+const slider = document.getElementById("slider");
+const afterImage = document.getElementById("afterImage");
+
+if (slider && afterImage) {
+  slider.addEventListener("input", function(){
+    afterImage.style.width = slider.value + "%";
+  });
+}
+
+/* ESTIMATOR */
+function estimate(){
+  let size = document.getElementById("size").value;
+  let price = size * 2;
+  const priceEl = document.getElementById("price");
+  const label = priceEl.getAttribute("data-en");
+  priceEl.innerText = label + " $" + price;
+}
+
+/* LANGUAGE SWITCHER */
+function setLanguage(lang) {
+  document.querySelectorAll("[data-en]").forEach(el => {
+    el.innerHTML = el.getAttribute(`data-${lang}`);
+  });
+}
+
+</script>
+
+</body>
+</html>
